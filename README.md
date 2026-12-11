@@ -1,3 +1,5 @@
+_End of Life: PEARL is no longer maintained_
+
 <h1 align=center>PEARL API & Infrastructure</h1>
 
 <img width="1161" alt="image" src="https://user-images.githubusercontent.com/371666/155303281-fafe417e-3e66-46c2-8a1d-20b9d25b89cd.png">
